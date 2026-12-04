@@ -4,7 +4,7 @@
  
 📧 jyw1155@naver.com
  
-- 📄 **ICML 2026** Trustworthy AI for Good Workshop 논문 채택 (공동 1저자) · [Paper](https://openreview.net/forum?id=Imcv0X7c36)
+- 📄 **ICML 2026** Trustworthy AI for Good Workshop 논문 채택 (공동 1저자) · [Paper](https://icml.cc/virtual/2026/76975)
 - 🏆 **DEVOCEAN AI Fellowship 7기 최우수연구상** (SKT)
 - 🛡️ 금융 AI 가드레일을 개인 프로젝트로 설계부터 AWS 배포까지 구현
  
